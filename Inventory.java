@@ -27,7 +27,7 @@ public class Inventory {
         
         int stock;
         int minimum;
-
+        //OOP Structure
         Product object = new Product();
 
         System.out.println("\nInventory Report");
