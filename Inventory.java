@@ -1,13 +1,18 @@
 import java.util.Scanner;
 
-
-public class Inventory {
+class Product{
+    String name;
+    int stock;
+    int minimumStock;
     static void stockStatus(String product,int stock, int minimumStock){
     if(stock < minimumStock)
         System.out.println(product + " Restock Required");
     else
         System.out.println(product + " Stock OK");
     }
+}
+
+public class Inventory {
 
     public static void main(String[] args) {
 
@@ -17,19 +22,17 @@ public class Inventory {
         n = sc.nextInt();
 
         while(n > 0){
-            String product;
+            Product product = new Product(); 
             System.out.println("Enter product name:");
-            product = sc.next();
+            product.name = sc.next();
 
-            int stock;
             System.out.println("Stock:");
-            stock = sc.nextInt();
+            product.stock = sc.nextInt();
 
-            int minimumStock;
             System.out.println("Minimum:");
-            minimumStock = sc.nextInt();
+            product.minimumStock = sc.nextInt();
 
-            stockStatus(product,stock,minimumStock);
+            product.stockStatus(product.name, product.stock, product.minimumStock);
             n--;
         }
     }
