@@ -1,9 +1,17 @@
 import java.util.Scanner;
 
 public class Inventory {
+    String product;
+	int stock;
+	int min;
+	
+    Inventory(string product, int stock, int min){
+        this.product=product;
+        this.stock=stock;
+        this.min=min;
+    }
 
-
-void Restock(int stock,int min){
+    void Restock(string product, int stock,int min){
         int inventory=new Inventory(product,stock,min);
 
 	    if(stock<min)
@@ -16,45 +24,28 @@ void Restock(int stock,int min){
 
         Scanner sc = new Scanner(System.in);
 
-        String product1,product2,product3,product4,product5;
-        int stock1,stock2,stock3,stock4,stock5;
-        int min1,min2,min3,min4,min5;
+        String product[];
+        int stock[];
+        int min[];
 
+
+       
+	for(int i=0;i<4;i++){
         System.out.println("Enter product name:");
-        product1 = sc.next();
+        product[] = sc.next();
         System.out.println("Stock:");
-        stock1 = sc.nextInt();
+        stock[] = sc.nextInt();
         System.out.println("Minimum:");
-        min1 = sc.nextInt();
+        min[] = sc.nextInt();
+	}
+   
 
-        System.out.println("Enter product name:");
-        product2 = sc.next();
-        System.out.println("Stock:");
-        stock2 = sc.nextInt();
-        System.out.println("Minimum:");
-        min2 = sc.nextInt();
-
-        System.out.println("Enter product name:");
-        product3 = sc.next();
-        System.out.println("Stock:");
-        stock3 = sc.nextInt();
-        System.out.println("Minimum:");
-        min3 = sc.nextInt();
-
-        System.out.println("Enter product name:");
-        product4 = sc.next();
-        System.out.println("Stock:");
-        stock4 = sc.nextInt();
-        System.out.println("Minimum:");
-        min4 = sc.nextInt();
-
-        System.out.println("Enter product name:");
-        product5 = sc.next();
-        System.out.println("Stock:");
-        stock5 = sc.nextInt();
-        System.out.println("Minimum:");
-        min5 = sc.nextInt();
-
+        Restock(product1,stock1,min1);
+        Restock(product2,stock2,min2);
+        Restock(product3,stock3,min3);
+        Restock(product4,stock4,min4);
+        Restock(product5,stock5,min5);
+        
         
 
         
