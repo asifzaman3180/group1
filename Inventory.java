@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+//product function
 class Product{
         int max;
         
@@ -9,10 +9,13 @@ class Product{
            
 
         }
+
+        // can not use max String[max]
         String product_name[] = new String[100];
         int stock[] = new int[100];
         int minimum[] = new int[100];
         
+        //  shows if stock is enough or not
 
         public void is_enough(String product_name,int stock_val,int minimum_val){
           if(stock_val < minimum_val)
@@ -22,7 +25,7 @@ class Product{
         }
 
 }
-
+// main function
 public class Inventory {
 
     public static void main(String[] args) {
@@ -32,11 +35,11 @@ public class Inventory {
         int max_product;
         System.out.println("Enter Max product :");
         max_product = sc.nextInt();
-
+        // constructor 
         Product product = new Product(max_product);
        
 
-       
+       // input 
         for(int i=0;i<max_product;i++){ 
 
         System.out.println("Enter product name:");
@@ -47,7 +50,10 @@ public class Inventory {
         product.minimum[i] = sc.nextInt();
 
         }
+        
 
+
+        // output
         System.out.println("\nInventory Report");
 
         for(int i=0;i<max_product;i++){ 
