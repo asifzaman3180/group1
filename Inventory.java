@@ -1,66 +1,53 @@
 import java.util.Scanner;
 
-public class Inventory {
+class Product {
+    String Name_Of_product;
+    int stock_Of_product;
+    int minimumStock_Of_product;
 
-
-    static Scanner scanner = new Scanner(System.in);
-
-    public static void main(String[] args) {
-
-        String Name_Of_product1, Name_Of_product2, Name_Of_product3, Name_Of_product4, Name_Of_product5;
-        int stock_Of_product1, stock_Of_product2, stock_Of_product3, stock_Of_product4, stock_Of_product5;
-        int minimumStock_Of_product1, minimumStock_Of_product2, minimumStock_Of_product3, minimumStock_Of_product4, minimumStock_Of_product5;
-
-        Name_Of_product1 = getName_Of_product();
-        stock_Of_product1 = getstock_Of_product();
-        minimumStock_Of_product1 = getminimumStock_Of_product();
-
-        Name_Of_product2 = getName_Of_product();
-        stock_Of_product2 = getstock_Of_product();
-        minimumStock_Of_product2 = getminimumStock_Of_product();
-
-        Name_Of_product3 = getName_Of_product();
-        stock_Of_product3 = getstock_Of_product();
-        minimumStock_Of_product3 = getminimumStock_Of_product();
-
-        Name_Of_product4 = getName_Of_product();
-        stock_Of_product4 = getstock_Of_product();
-        minimumStock_Of_product4 = getminimumStock_Of_product();
-
-        Name_Of_product5 = getName_Of_product();
-        stock_Of_product5 = getstock_Of_product();
-        minimumStock_Of_product5 = getminimumStock_Of_product();
-
-        System.out.println("\nInventory Report");
-
-        checkStatus(Name_Of_product1, stock_Of_product1, minimumStock_Of_product1);
-        checkStatus(Name_Of_product2, stock_Of_product2, minimumStock_Of_product2);
-        checkStatus(Name_Of_product3, stock_Of_product3, minimumStock_Of_product3);
-        checkStatus(Name_Of_product4, stock_Of_product4, minimumStock_Of_product4);
-        checkStatus(Name_Of_product5, stock_Of_product5, minimumStock_Of_product5);
-
+    public Product(String Name_Of_product, int stock_Of_product, int minimumStock_Of_product) {
+        this.Name_Of_product = Name_Of_product;
+        this.stock_Of_product = stock_Of_product;
+        this.minimumStock_Of_product = minimumStock_Of_product;
     }
 
-    public static String getName_Of_product() {
-        System.out.println("Enter product name:");
-        return scanner.next();
-    }
-
-    public static int getstock_Of_product() {
-        System.out.println("Stock:");
-        return scanner.nextInt();
-    }
-
-    public static int getminimumStock_Of_product() {
-        System.out.println("Minimum:");
-        return scanner.nextInt();
-    }
-
-    public static void checkStatus(String Name_Of_product, int stock_Of_product, int minimumStock_Of_product) {
+    public void checkStatus() {
         if (stock_Of_product < minimumStock_Of_product) {
             System.out.println(Name_Of_product + " Restock Required");
         } else {
             System.out.println(Name_Of_product + " Stock OK");
         }
+    }
+}
+
+public class Inventory {
+    static Scanner scanner = new Scanner(System.in);
+
+    public static void main(String[] args) {
+        
+        Product product1 = product_info();
+        Product product2 = product_info();
+        Product product3 = product_info();
+        Product product4 = product_info();
+        Product product5 = product_info();
+
+        System.out.println("\nInventory Report");
+
+        product1.checkStatus();
+        product2.checkStatus();
+        product3.checkStatus();
+        product4.checkStatus();
+        product5.checkStatus();
+    }
+
+    public static Product product_info() {
+        System.out.println("Enter product name:");
+        String Name_Of_product = scanner.next();
+        System.out.println("Stock:");
+        int stock_Of_product = scanner.nextInt();
+        System.out.println("Minimum:");
+        int minimumStock_Of_product = scanner.nextInt();
+        
+        return new Product(Name_Of_product, stock_Of_product, minimumStock_Of_product);
     }
 }
