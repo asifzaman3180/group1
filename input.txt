@@ -1,0 +1,15 @@
+Laptop
+15
+10
+Mouse
+25
+20
+Keyboard
+8
+12
+Monitor
+5
+7
+Printer
+3
+5
