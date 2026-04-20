@@ -6,71 +6,71 @@ public class Inventory {
 
         Scanner sc = new Scanner(System.in);
 
-        String p1,p2,p3,p4,p5;
-        int s1,s2,s3,s4,s5;
-        int m1,m2,m3,m4,m5;
+        String Apple,ice_creem,mango,orange,banana;
+        int Apple_stock,ice_creem_stock,mango_stock,orange_stock,banana_stock;
+        int req_apple,req_ice_creem,req_mango,req_orange,req_banana;
 
         System.out.println("Enter product name:");
-        p1 = sc.next();
+        Apple = sc.next();
         System.out.println("Stock:");
-        s1 = sc.nextInt();
+        Apple_stock = sc.nextInt();
         System.out.println("Minimum:");
-        m1 = sc.nextInt();
+        req_apple = sc.nextInt();
 
         System.out.println("Enter product name:");
-        p2 = sc.next();
+        ice_creem = sc.next();
         System.out.println("Stock:");
-        s2 = sc.nextInt();
+        ice_creem_stock = sc.nextInt();
         System.out.println("Minimum:");
-        m2 = sc.nextInt();
+        req_ice_creem = sc.nextInt();
 
         System.out.println("Enter product name:");
-        p3 = sc.next();
+        mango = sc.next();
         System.out.println("Stock:");
-        s3 = sc.nextInt();
+        mango_stock = sc.nextInt();
         System.out.println("Minimum:");
-        m3 = sc.nextInt();
+        req_mango = sc.nextInt();
 
         System.out.println("Enter product name:");
-        p4 = sc.next();
+        orange = sc.next();
         System.out.println("Stock:");
-        s4 = sc.nextInt();
+        orange_stock = sc.nextInt();
         System.out.println("Minimum:");
-        m4 = sc.nextInt();
+        req_orange = sc.nextInt();
 
         System.out.println("Enter product name:");
-        p5 = sc.next();
+        banana = sc.next();
         System.out.println("Stock:");
-        s5 = sc.nextInt();
+        banana_stock = sc.nextInt();
         System.out.println("Minimum:");
-        m5 = sc.nextInt();
+        req_banana = sc.nextInt();
 
         System.out.println("\nInventory Report");
 
-        if(s1 < m1)
-            System.out.println(p1 + " Restock Required");
+        if(Apple_stock < req_apple)
+            System.out.println(Apple + " Restock Required");
         else
-            System.out.println(p1 + " Stock OK");
+            System.out.println(Apple + " Stock OK");
 
-        if(s2 < m2)
-            System.out.println(p2 + " Restock Required");
+        if(ice_creem_stock < req_ice_creem)
+            System.out.println(ice_creem + " Restock Required");
         else
-            System.out.println(p2 + " Stock OK");
+            System.out.println(ice_creem + " Stock OK");
 
-        if(s3 < m3)
-            System.out.println(p3 + " Restock Required");
+        if(mango_stock < req_mango)
+            System.out.println(mango + " Restock Required");
         else
-            System.out.println(p3 + " Stock OK");
+            System.out.println(mango + " Stock OK");
 
-        if(s4 < m4)
-            System.out.println(p4 + " Restock Required");
+        if(orange_stock < req_orange)
+            System.out.println(orange + " Restock Required");
         else
-            System.out.println(p4 + " Stock OK");
+            System.out.println(orange + " Stock OK");
 
-        if(s5 < m5)
-            System.out.println(p5 + " Restock Required");
+        if(banana_stock < req_banana)
+            System.out.println(banana + " Restock Required");
         else
-            System.out.println(p5 + " Stock OK");
+            System.out.println(banana + " Stock OK");
 
     }
- } 
+} 
