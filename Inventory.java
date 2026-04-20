@@ -1,6 +1,6 @@
 import java.util.Scanner;
 class Product_Information{ //class creation for product information and generating report
-    String product_name;
+    String product_name;//variable declearation
     int stock_value;
     int min_value; 
     public void product(){  //Taking product information 
