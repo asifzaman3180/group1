@@ -2,6 +2,16 @@ import java.util.Scanner;
 
 public class Inventory {
 
+
+void Restock(int stock,int min){
+        int inventory=new Inventory(product,stock,min);
+
+	    if(stock<min)
+		    System.out.println(product + " Restock Required");
+	    else
+		    System.out.println(product + " Stock OK");
+    }
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -45,32 +55,8 @@ public class Inventory {
         System.out.println("Minimum:");
         min5 = sc.nextInt();
 
-        System.out.println("\nInventory Report");
+        
 
-        if(stock1 < min1)
-            System.out.println(product1 + " Restock Required");
-        else
-            System.out.println(product1 + " Stock OK");
-
-        if(stock2 < min2)
-            System.out.println(product2 + " Restock Required");
-        else
-            System.out.println(product2 + " Stock OK");
-
-        if(stock3 < min3)
-            System.out.println(product3 + " Restock Required");
-        else
-            System.out.println(product3 + " Stock OK");
-
-        if(stock4 < min4)
-            System.out.println(product4 + " Restock Required");
-        else
-            System.out.println(product4 + " Stock OK");
-
-        if(stock5 < min5)
-            System.out.println(product5 + " Restock Required");
-        else
-            System.out.println(product5 + " Stock OK");
-
+        
     }
 }
