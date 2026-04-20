@@ -4,73 +4,73 @@ public class Inventory {
 
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
 
-        String p1,p2,p3,p4,p5;
-        int s1,s2,s3,s4,s5;
-        int m1,m2,m3,m4,m5;
-
-        System.out.println("Enter product name:");
-        p1 = sc.next();
-        System.out.println("Stock:");
-        s1 = sc.nextInt();
-        System.out.println("Minimum:");
-        m1 = sc.nextInt();
+        String Name_Of_product1,Name_Of_product2,Name_Of_product3,Name_Of_product4,Name_Of_product5;
+        int stock_Of_product1,stock_Of_product2,stock_Of_product3,stock_Of_product4,stock_Of_product5;
+        int minimumStock_Of_product1,minimumStock_Of_product2,minimumStock_Of_product3,minimumStock_Of_product4,minimumStock_Of_product5;
 
         System.out.println("Enter product name:");
-        p2 = sc.next();
+        Name_Of_product1 = scanner.next();
         System.out.println("Stock:");
-        s2 = sc.nextInt();
+        stock_Of_product1 = scanner.nextInt();
         System.out.println("Minimum:");
-        m2 = sc.nextInt();
+        minimumStock_Of_product1 = scanner.nextInt();
 
         System.out.println("Enter product name:");
-        p3 = sc.next();
+        Name_Of_product2 = scanner.next();
         System.out.println("Stock:");
-        s3 = sc.nextInt();
+        stock_Of_product2 = scanner.nextInt();
         System.out.println("Minimum:");
-        m3 = sc.nextInt();
+        minimumStock_Of_product2 = scanner.nextInt();
 
         System.out.println("Enter product name:");
-        p4 = sc.next();
+        Name_Of_product3 = scanner.next();
         System.out.println("Stock:");
-        s4 = sc.nextInt();
+        stock_Of_product3 = scanner.nextInt();
         System.out.println("Minimum:");
-        m4 = sc.nextInt();
+        minimumStock_Of_product3 = scanner.nextInt();
 
         System.out.println("Enter product name:");
-        p5 = sc.next();
+        Name_Of_product4 = scanner.next();
         System.out.println("Stock:");
-        s5 = sc.nextInt();
+        stock_Of_product4 = scanner.nextInt();
         System.out.println("Minimum:");
-        m5 = sc.nextInt();
+        minimumStock_Of_product4 = scanner.nextInt();
+
+        System.out.println("Enter product name:");
+        Name_Of_product5 = scanner.next();
+        System.out.println("Stock:");
+        stock_Of_product5 = scanner.nextInt();
+        System.out.println("Minimum:");
+        minimumStock_Of_product5 = scanner.nextInt();
 
         System.out.println("\nInventory Report");
 
-        if(s1 < m1)
-            System.out.println(p1 + " Restock Required");
+        if(stock_Of_product1 < minimumStock_Of_product1)
+            System.out.println(Name_Of_product1 + " Restock Required");
         else
-            System.out.println(p1 + " Stock OK");
+            System.out.println(Name_Of_product1 + " Stock OK");
 
-        if(s2 < m2)
-            System.out.println(p2 + " Restock Required");
+        if(stock_Of_product2 < minimumStock_Of_product2)
+            System.out.println(Name_Of_product2 + " Restock Required");
         else
-            System.out.println(p2 + " Stock OK");
+            System.out.println(Name_Of_product2 + " Stock OK");
 
-        if(s3 < m3)
-            System.out.println(p3 + " Restock Required");
+        if(stock_Of_product3 < minimumStock_Of_product3)
+            System.out.println(Name_Of_product3 + " Restock Required");
         else
-            System.out.println(p3 + " Stock OK");
+            System.out.println(Name_Of_product3 + " Stock OK");
 
-        if(s4 < m4)
-            System.out.println(p4 + " Restock Required");
+        if(stock_Of_product4 < minimumStock_Of_product4)
+            System.out.println(Name_Of_product4 + " Restock Required");
         else
-            System.out.println(p4 + " Stock OK");
+            System.out.println(Name_Of_product4 + " Stock OK");
 
-        if(s5 < m5)
-            System.out.println(p5 + " Restock Required");
+        if(stock_Of_product5 < minimumStock_Of_product5)
+            System.out.println(Name_Of_product5 + " Restock Required");
         else
-            System.out.println(p5 + " Stock OK");
+            System.out.println(Name_Of_product5 + " Stock OK");
 
     }      
 }
