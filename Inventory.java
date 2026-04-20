@@ -15,13 +15,14 @@ class Product{
 public class Inventory {
 
     public static void main(String[] args) {
-
+        //Scanner for taking input
         Scanner sc = new Scanner(System.in);
 
-        int n;
-        n = sc.nextInt();
+        System.out.println("Enter product quantity:");
+        int quantity;
+        quantity = sc.nextInt();
 
-        while(n > 0){
+        while(quantity > 0){
             Product product = new Product(); 
             System.out.println("Enter product name:");
             product.name = sc.next();
@@ -33,7 +34,7 @@ public class Inventory {
             product.minimumStock = sc.nextInt();
 
             product.stockStatus(product.name, product.stock, product.minimumStock);
-            n--;
+            quantity--;
         }
     }
 }
