@@ -1,5 +1,6 @@
 import java.util.Scanner;
 
+//created a dedicated class for products
 class Product {
     String name;
     int stock;
@@ -11,6 +12,7 @@ class Product {
         this.minimum = minimum;
     }
 
+    //created a mathod to check thye availability inside the product class
     public void checkStock() {
         if (this.stock < this.minimum) {
             System.out.println(this.name + ": Restock Required");
@@ -23,7 +25,7 @@ class Product {
 public class Inventory {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        Product[] inventoryList = new Product[5];
+        Product[] inventoryList = new Product[5]; //declared an array of product class
 
         for (int i = 1; i <= 5; i++) {
             System.out.print("Enter name for the product number " + i + ":");
@@ -32,14 +34,14 @@ public class Inventory {
             int stock = sc.nextInt();
             System.out.print("Enter minimum stock requirement for the product:");
             int minimum = sc.nextInt();
-
-            inventoryList[i] = new Product(name, stock, minimum);
+            //took the name, stock and minimum amount as saperate input
+            inventoryList[i] = new Product(name, stock, minimum); //used the inputs to create an object of the product class
         }
-
+        //used the mathod inside the product class to check availability
         for (Product p : inventoryList) {
             p.checkStock();
         }
-        
+        //closed scanner
         sc.close();
     }
 }
