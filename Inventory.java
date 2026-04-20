@@ -1,22 +1,22 @@
 import java.util.Scanner; //import file 
 
-public class Student {
+public class Student { //Class declaration
     Student() {
-        System.out.println("Hi");
+        System.out.println("Hi"); //Constructor calling
     }
 }
 
-public class Inventory {
+public class Inventory { //given Class
 
-    public static void main(String[] args) {
+    public static void main(String[] args) { //main function
 
         Scanner scanner = new Scanner(System.in);
 
-        String price1,price2,price3,price4,price5;
+        String price1,price2,price3,price4,price5; //Input
         int sell1,sell2,sell3,sell4,sell5;
         int minimu1,minnimum2,minimum3,minimum4,minimum5;
 
-        System.out.println("Enter product name:");
+        System.out.println("Enter product name:"); //output
         price1 = scanner.next();
         System.out.println("Stock: ");
         sell1 = sc.nextInt();
@@ -51,12 +51,12 @@ public class Inventory {
         System.out.println("Minimum :" );
         minimum5 = scanner.nextInt();
 
-        System.out.println("\nInventory Report "  );
+        System.out.println("\nInventory Report "  ); //Condition && Decision making
 
         if(s1 < m1)
-            System.out.println(price1 + " Restock Required" );
+            System.out.println(price1 + " Restock Required" ); //If condition is true
         else
-            System.out.println(price1 + " Stock OK");
+            System.out.println(price1 + " Stock OK"); //if condition is false
 
         if(sell2 < minimum2)
             System.out.println(price2 + " Restock Required ");
@@ -64,7 +64,7 @@ public class Inventory {
             System.out.println(price2 + " Stock OK ");
 
         if(sell3 < minimum3)
-            System.out.println(price3 + " Restock Required ");
+            System.out.println(price3 + " Restock Required "); //compare sell and minimum
         else
             System.out.println(price3 + " Stock OK ");
 
@@ -76,7 +76,7 @@ public class Inventory {
         if(sell5 < minimum5)
             System.out.println(price5 + " Restock Required  ");
         else
-            System.out.println(price5 + " Stock OK ");
+            System.out.println(price5 + " Stock OK "); //SUMMARY REPORT
 
     }
 }
