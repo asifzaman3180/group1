@@ -27,11 +27,12 @@ public class Inventory {
         for (int i = 0; i < 5; i++)
         {
             if(s[i] < m[i])
-                System.out.println(p[i] + " Restock Required");
+                System.out.println(p[i] + " Restock Needed");
             else
                 System.out.println(p[i] + " Stock OK");
         }
     
 
+        // if current stock is more then minimum limit than the company is out of danger
     }
 }
