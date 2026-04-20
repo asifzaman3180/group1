@@ -4,13 +4,13 @@ public class Inventory {
     String product;
 	int stock;
 	int min;
-	
+	//OOP structure
     Inventory(string product, int stock, int min){
         this.product=product;
         this.stock=stock;
         this.min=min;
     }
-
+    //module
     void Restock(string product, int stock,int min){
         int inventory=new Inventory(product,stock,min);
 
