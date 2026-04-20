@@ -1,5 +1,7 @@
  import java.util.Scanner;
 
+
+
  class Product{
     String product;
     int stock;
