@@ -2,10 +2,11 @@ import java.util.Scanner;
 
 //Creating new class
 class Product{
+    
     String name;
     int stock;
     int minimumStock;
-
+    
     //this method checks if the product stock if more than the minimum stock required
     static void stockStatus(String product,int stock, int minimumStock){
     if(stock < minimumStock)
@@ -26,24 +27,29 @@ public class Inventory {
         int quantity;
         quantity = sc.nextInt();
 
-        while(quantity > 0){
-            Product product = new Product(); 
+        //declaring new product
+        Product product = new Product();
 
-            //Taking input for product name
+        //declaring arrays for products name, stock and minimum stock
+        String[] productName = new String[quantity];
+        int[] productStock = new int[quantity];
+        int[] productMinimumStock = new int[quantity];
+        for(int i = 0; i < quantity; i++){
+            //taking product name input
             System.out.println("Enter product name:");
-            product.name = sc.next();
+            productName[i] = sc.next();
+            
 
             //taking input for product stock
             System.out.println("Stock:");
-            product.stock = sc.nextInt();
+            productStock[i] = sc.nextInt();
 
             //taking input for minimum stock
             System.out.println("Minimum:");
-            product.minimumStock = sc.nextInt();
+            productMinimumStock[i] = sc.nextInt();
 
             //Printing if the product's stock is ok or needed.
-            product.stockStatus(product.name, product.stock, product.minimumStock);
-            quantity--;
+            product.stockStatus(productName[i], productStock[i], productMinimumStock[i]);
         }
     }
 }
