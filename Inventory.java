@@ -6,6 +6,13 @@ class Product{
         int stock[] = new int[100];
         int minimum[] = new int[100];
 
+        public void is_enough(String product_name,int stock_val,int minimum_val){
+          if(stock_val < minimum_val)
+            System.out.println(product_name + " Restock Required");
+        else
+            System.out.println(product_name + " Stock OK");  
+        }
+
 }
 
 public class Inventory {
@@ -60,10 +67,7 @@ public class Inventory {
 
         for(int i=0;i<5;i++){ 
 
-        if(product.stock[i] < product.minimum[i])
-            System.out.println(product.product_name[i] + " Restock Required");
-        else
-            System.out.println(product.product_name[i] + " Stock OK");
+            product.is_enough(product.product_name[i],product.stock[i],product.minimum[i]);
         }
 /*
         if(product.stock[2] < product.minimum[2])
