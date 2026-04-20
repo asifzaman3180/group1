@@ -12,9 +12,9 @@ public class Inventory {
 
         System.out.println("Enter product name:");
         price1 = scanner.next();
-        System.out.println("Stock:");
+        System.out.println("Stock: ");
         sell1 = sc.nextInt();
-        System.out.println("Minimum:");
+        System.out.println("Minimum: ");
         minimum1 = scanner.nextInt();
 
         System.out.println("Enter product name:");
@@ -33,44 +33,44 @@ public class Inventory {
 
         System.out.println("Enter product name:");
         price4 = scanner.next();
-        System.out.println("Stock:");
+        System.out.println("Stock:" );
         sell4 = scanner.nextInt();
-        System.out.println("Minimum:");
+        System.out.println("Minimum:" );
         minimum4 = scanner.nextInt();
 
-        System.out.println("Enter product name:");
+        System.out.println("Enter product name: ");
         price5 = scanner.next();
-        System.out.println("Stock:");
+        System.out.println("Stock: " );
         sell5 = scanner.nextInt();
-        System.out.println("Minimum:");
+        System.out.println("Minimum :" );
         minimum5 = scanner.nextInt();
 
-        System.out.println("\nInventory Report");
+        System.out.println("\nInventory Report "  );
 
         if(s1 < m1)
-            System.out.println(price1 + " Restock Required");
+            System.out.println(price1 + " Restock Required" );
         else
             System.out.println(price1 + " Stock OK");
 
         if(sell2 < minimum2)
-            System.out.println(price2 + " Restock Required");
+            System.out.println(price2 + " Restock Required ");
         else
-            System.out.println(price2 + " Stock OK");
+            System.out.println(price2 + " Stock OK ");
 
         if(sell3 < minimum3)
-            System.out.println(price3 + " Restock Required");
+            System.out.println(price3 + " Restock Required ");
         else
-            System.out.println(price3 + " Stock OK");
+            System.out.println(price3 + " Stock OK ");
 
         if(sell4 < minimum4)
-            System.out.println(price4 + " Restock Required");
+            System.out.println(price4 + " Restock Required ");
         else
-            System.out.println(price4 + " Stock OK");
+            System.out.println(price4 + " Stock OK ");
 
         if(sell5 < minimum5)
-            System.out.println(price5 + " Restock Required");
+            System.out.println(price5 + " Restock Required  ");
         else
-            System.out.println(price5 + " Stock OK");
+            System.out.println(price5 + " Stock OK ");
 
     }
 }
