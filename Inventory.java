@@ -6,18 +6,18 @@ public class Inventory {
 
         Scanner sc = new Scanner(System.in);
 
-        String[] p = new String[5];
-        int[] s = new int[5];
-        int[] m = new int[5];
+        String[] product = new String[5];
+        int[] stock = new int[5];
+        int[] min_stock = new int[5];
 
         for (int i = 0; i < 5; i++)     // taking input
         {
             System.out.println("Enter product name:");
-            p[i] = sc.next();
+            product[i] = sc.next();
             System.out.println("Stock:");
-            s[i] = sc.nextInt();
+            stock[i] = sc.nextInt();
             System.out.println("Minimum:");
-            m[i] = sc.nextInt();
+            min_stock[i] = sc.nextInt();
         }
 
 
@@ -26,10 +26,10 @@ public class Inventory {
 
         for (int i = 0; i < 5; i++)     // compairing stock
         {
-            if(s[i] < m[i])
-                System.out.println(p[i] + " Restock Needed");
+            if(stock[i] < min_stock[i])
+                System.out.println(product[i] + " Restock Needed");
             else
-                System.out.println(p[i] + " Stock OK");
+                System.out.println(product[i] + " Stock OK");
         }
     
 
