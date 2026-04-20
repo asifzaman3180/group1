@@ -6,9 +6,9 @@ public class Inventory {
 
         Scanner sc = new Scanner(System.in);
 
-        String p[100];
-        int s[100];
-        int m[100];
+        String p[] = new String[100];
+        int s[] = new int[100];
+        int m[] = new int[100];
 
         System.out.println("Enter product name:");
         p[1] = sc.next();
