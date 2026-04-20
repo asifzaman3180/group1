@@ -6,71 +6,71 @@ public class Inventory {
 
         Scanner sc = new Scanner(System.in);
 
-        String p1,p2,p3,p4,p5;
-        int s1,s2,s3,s4,s5;
-        int m1,m2,m3,m4,m5;
+        String chips,speed,coco,rice,water;
+        int chips_stock,speed_stock,coco_stock,rice_stock,water_stock;
+        int chips_min,speed_min,coco_min,rice_min,water_min;
 
         System.out.println("Enter product name:");
-        p1 = sc.next();
+        chips = sc.next();
         System.out.println("Stock:");
-        s1 = sc.nextInt();
+        chips_stock = sc.nextInt();
         System.out.println("Minimum:");
-        m1 = sc.nextInt();
+        chips_min = sc.nextInt();
 
         System.out.println("Enter product name:");
-        p2 = sc.next();
+        speed = sc.next();
         System.out.println("Stock:");
-        s2 = sc.nextInt();
+        speed_stock = sc.nextInt();
         System.out.println("Minimum:");
-        m2 = sc.nextInt();
+        speed_min = sc.nextInt();
 
         System.out.println("Enter product name:");
-        p3 = sc.next();
+        coco = sc.next();
         System.out.println("Stock:");
-        s3 = sc.nextInt();
+        coco_stock = sc.nextInt();
         System.out.println("Minimum:");
-        m3 = sc.nextInt();
+        coco_min = sc.nextInt();
 
         System.out.println("Enter product name:");
-        p4 = sc.next();
+        rice = sc.next();
         System.out.println("Stock:");
-        s4 = sc.nextInt();
+        rice_stock = sc.nextInt();
         System.out.println("Minimum:");
-        m4 = sc.nextInt();
+        rice_min = sc.nextInt();
 
         System.out.println("Enter product name:");
-        p5 = sc.next();
+        water = sc.next();
         System.out.println("Stock:");
-        s5 = sc.nextInt();
+        water_stock = sc.nextInt();
         System.out.println("Minimum:");
-        m5 = sc.nextInt();
+        water_min = sc.nextInt();
 
         System.out.println("\nInventory Report");
 
-        if(s1 < m1)
-            System.out.println(p1 + " Restock Required");
+        if(chips_stock < chips_min)
+            System.out.println(chips + " Restock Required");
         else
-            System.out.println(p1 + " Stock OK");
+            System.out.println(chips + " Stock OK");
 
-        if(s2 < m2)
-            System.out.println(p2 + " Restock Required");
+        if(speed_stock < speed_min)
+            System.out.println(speed + " Restock Required");
         else
-            System.out.println(p2 + " Stock OK");
+            System.out.println(speed + " Stock OK");
 
-        if(s3 < m3)
-            System.out.println(p3 + " Restock Required");
+        if(coco_stock < coco_min)
+            System.out.println(coco + " Restock Required");
         else
-            System.out.println(p3 + " Stock OK");
+            System.out.println(coco + " Stock OK");
 
-        if(s4 < m4)
-            System.out.println(p4 + " Restock Required");
+        if(rice_stock < rice_min)
+            System.out.println(rice + " Restock Required");
         else
-            System.out.println(p4 + " Stock OK");
+            System.out.println(rice + " Stock OK");
 
-        if(s5 < m5)
-            System.out.println(p5 + " Restock Required");
+        if(water_stock < water_min)
+            System.out.println(water + " Restock Required");
         else
-            System.out.println(p5 + " Stock OK");
+            System.out.println(water + " Stock OK");
 
     }
 }
