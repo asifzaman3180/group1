@@ -3,10 +3,10 @@ import java.util.Scanner;
 public class Inventory {
 
     
-    static void Input(String product[], int stock[], int min_stock[])
+    static void Input(String product[], int stock[], int min_stock[], int num)
     {
         Scanner sc = new Scanner(System.in);
-        for (int i = 0; i < 5; i++)
+        for (int i = 0; i < num; i++)
         {
             System.out.println("Enter product name:");
             product[i] = sc.next();
@@ -19,13 +19,16 @@ public class Inventory {
 
     public static void main(String[] args) 
     {
-        String[] product = new String[5];
-        int[] stock = new int[5];
-        int[] min_stock = new int[5];
+        int num = 5;
+        String[] product = new String[num];
+        int[] stock = new int[num];
+        int[] min_stock = new int[num];
+
+        Input(product, stock, min_stock, num);
 
         System.out.println("\nInventory Report");
 
-        for (int i = 0; i < 5; i++)     // compairing stock
+        for (int i = 0; i < num; i++)     // compairing stock
         {
             if(stock[i] < min_stock[i])
                 System.out.println(product[i] + " Restock Needed");
