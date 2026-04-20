@@ -61,7 +61,7 @@ public class Inventory {
         if(product.stock[2] < product.minimum[2])
             System.out.println(product.product_name[2] + " Restock Required");
         else
-            System.out.println(product.p[2] + " Stock OK");
+            System.out.println(product.product_name[2] + " Stock OK");
 
         if(product.stock[3] < product.minimum[3])
             System.out.println(product.product_name[3] + " Restock Required");
