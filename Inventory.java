@@ -72,5 +72,5 @@ public class Inventory {
         else
             System.out.println(p5 + " Stock OK");
 
-    }
+    }      
 }
