@@ -4,37 +4,51 @@ public class Inventory {
 
     public static void main(String[] args) {
         Scanner scanning = new Scanner(System.in);
-
-        String[] products = new String[5];
-        int[] stocks = new int[5];
-        int[] minimums = new int[5];
+        Product[] products = new Product[5];
 
         for (int i = 0; i < products.length; i++) {
-            readProduct(scanning, products, stocks, minimums, i);
+            products[i] = readProduct(scanning);
         }
 
         System.out.println("\nInventory Report");
-        for (int i = 0; i < products.length; i++) {
-            printReport(products[i], stocks[i], minimums[i]);
+        for (Product product : products) {
+            product.printReport();
         }
 
         scanning.close();
     }
 
-    private static void readProduct(Scanner scanning, String[] products, int[] stocks, int[] minimums, int index) {
+    private static Product readProduct(Scanner scanning) {
         System.out.println("Enter product name:");
-        products[index] = scanning.next();
+        String name = scanning.next();
         System.out.println("Stock:");
-        stocks[index] = scanning.nextInt();
+        int stock = scanning.nextInt();
         System.out.println("Minimum:");
-        minimums[index] = scanning.nextInt();
+        int minimum = scanning.nextInt();
+        return new Product(name, stock, minimum);
+    }
+}
+
+class Product {
+    private final String name;
+    private final int stock;
+    private final int minimum;
+
+    public Product(String name, int stock, int minimum) {
+        this.name = name;
+        this.stock = stock;
+        this.minimum = minimum;
     }
 
-    private static void printReport(String product, int stock, int minimum) {
-        if (stock < minimum) {
-            System.out.println(product + " Restock Required");
+    public boolean isRestockRequired() {
+        return stock < minimum;
+    }
+
+    public void printReport() {
+        if (isRestockRequired()) {
+            System.out.println(name + " Restock Required");
         } else {
-            System.out.println(product + " Stock OK");
+            System.out.println(name + " Stock OK");
         }
     }
 }
