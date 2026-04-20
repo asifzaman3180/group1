@@ -1,16 +1,13 @@
 import java.util.Scanner;
 
 public class Inventory {
+    Scanner sc = new Scanner(System.in);
+    String chips,speed,coco,rice,water;
+    int chips_stock,speed_stock,coco_stock,rice_stock,water_stock;
+    int chips_min,speed_min,coco_min,rice_min,water_min;
 
-    public static void main(String[] args) {
-
-        Scanner sc = new Scanner(System.in);
-
-        String chips,speed,coco,rice,water;
-        int chips_stock,speed_stock,coco_stock,rice_stock,water_stock;
-        int chips_min,speed_min,coco_min,rice_min,water_min;
-
-        System.out.println("Enter product name:");
+    void product_info(){
+         System.out.println("Enter product name:");
         chips = sc.next();
         System.out.println("Stock:");
         chips_stock = sc.nextInt();
@@ -44,7 +41,8 @@ public class Inventory {
         water_stock = sc.nextInt();
         System.out.println("Minimum:");
         water_min = sc.nextInt();
-
+    }
+    void Inventory_Report(){
         System.out.println("\nInventory Report");
 
         if(chips_stock < chips_min)
@@ -71,6 +69,10 @@ public class Inventory {
             System.out.println(water + " Restock Required");
         else
             System.out.println(water + " Stock OK");
+    }
+
+    public static void main(String[] args) {
+        
 
     }
 }
