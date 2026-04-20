@@ -16,13 +16,18 @@ public class Inventory {
         Product product = new Product();
        
 
-        System.out.println("Enter product name:");
-        product.product_name[1] = sc.next();
-        System.out.println("Stock:");
-        product.stock[1] = sc.nextInt();
-        System.out.println("Minimum:");
-        product.minimum[1] = sc.nextInt();
 
+        for(int i=0;i<5;i++){ 
+
+        System.out.println("Enter product name:");
+        product.product_name[i] = sc.next();
+        System.out.println("Stock:");
+        product.stock[i] = sc.nextInt();
+        System.out.println("Minimum:");
+        product.minimum[i] = sc.nextInt();
+
+        }
+/*
         System.out.println("Enter product name:");
         product.product_name[2] = sc.next();
         System.out.println("Stock:");
@@ -50,14 +55,17 @@ public class Inventory {
         product.stock[5] = sc.nextInt();
         System.out.println("Minimum:");
         product.minimum[5] = sc.nextInt();
-
+*/
         System.out.println("\nInventory Report");
 
-        if(product.stock[1] < product.minimum[1])
-            System.out.println(product.product_name[1] + " Restock Required");
-        else
-            System.out.println(product.product_name[1] + " Stock OK");
+        for(int i=0;i<5;i++){ 
 
+        if(product.stock[i] < product.minimum[i])
+            System.out.println(product.product_name[i] + " Restock Required");
+        else
+            System.out.println(product.product_name[i] + " Stock OK");
+        }
+/*
         if(product.stock[2] < product.minimum[2])
             System.out.println(product.product_name[2] + " Restock Required");
         else
@@ -77,6 +85,6 @@ public class Inventory {
             System.out.println(product.product_name[5] + " Restock Required");
         else
             System.out.println(product.product_name[5] + " Stock OK");
-
+*/
     }
 }
