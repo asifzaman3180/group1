@@ -24,12 +24,12 @@ public class Inventory {
 
 
     public static void main(String[] args) {
-        Inventory obj=new Inventory();
         input_taking_dicission();
         input_taking_dicission();
         input_taking_dicission();
         input_taking_dicission();
         input_taking_dicission();
+        Inventory object= new Inventory();
       
     }
 
