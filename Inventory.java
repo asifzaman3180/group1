@@ -8,7 +8,7 @@ public class Inventory {
     int chips_min,speed_min,coco_min,rice_min,water_min; // these int variables will tell us if the products are below minimum or not
 
     void product_info(){ // this mathod is for product informations
-         System.out.println("Enter product name:"); // product 1 info
+        System.out.println("Enter product name:"); // product 1 info
         chips = sc.next();
         System.out.println("Stock:");
         chips_stock = sc.nextInt();
