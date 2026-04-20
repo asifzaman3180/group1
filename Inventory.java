@@ -2,15 +2,11 @@ import java.util.Scanner;
 
 public class Inventory {
 
-    public static void main(String[] args) {
-
+    
+    static void Input(String product[], int stock[], int min_stock[])
+    {
         Scanner sc = new Scanner(System.in);
-
-        String[] product = new String[5];
-        int[] stock = new int[5];
-        int[] min_stock = new int[5];
-
-        for (int i = 0; i < 5; i++)     // taking input
+        for (int i = 0; i < 5; i++)
         {
             System.out.println("Enter product name:");
             product[i] = sc.next();
@@ -19,10 +15,15 @@ public class Inventory {
             System.out.println("Minimum:");
             min_stock[i] = sc.nextInt();
         }
+    }
 
+    public static void main(String[] args) 
+    {
+        String[] product = new String[5];
+        int[] stock = new int[5];
+        int[] min_stock = new int[5];
 
         System.out.println("\nInventory Report");
-
 
         for (int i = 0; i < 5; i++)     // compairing stock
         {
