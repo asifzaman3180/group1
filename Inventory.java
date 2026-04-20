@@ -1,5 +1,6 @@
 import java.util.Scanner;
 
+
 public class Inventory {
     Scanner sc = new Scanner(System.in); //sc is a scan fucntion 
     String chips,speed,coco,rice,water; // these are product names,,, these are string variables
