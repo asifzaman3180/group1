@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class Inventory {
-
+    
     public static void main(String[] args) {
         Scanner scanning = new Scanner(System.in);
         Product[] products = new Product[5];
