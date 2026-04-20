@@ -1,4 +1,10 @@
-import java.util.Scanner;
+import java.util.Scanner; //import file 
+
+public class Student {
+    Student() {
+        System.out.println("Hi");
+    }
+}
 
 public class Inventory {
 
