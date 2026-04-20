@@ -10,7 +10,7 @@ public class Inventory {
         int[] s = new int[5];
         int[] m = new int[5];
 
-        for (int i = 0; i < 5; i++)
+        for (int i = 0; i < 5; i++)     // taking input
         {
             System.out.println("Enter product name:");
             p[i] = sc.next();
@@ -24,7 +24,7 @@ public class Inventory {
         System.out.println("\nInventory Report");
 
 
-        for (int i = 0; i < 5; i++)
+        for (int i = 0; i < 5; i++)     // compairing stock
         {
             if(s[i] < m[i])
                 System.out.println(p[i] + " Restock Needed");
