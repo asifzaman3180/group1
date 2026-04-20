@@ -73,6 +73,8 @@ public class Inventory {
 
     public static void main(String[] args) {
         
-
+        Inventory newInvo =new Inventory();
+        newInvo.product_info();
+        newInvo.Inventory_Report();
     }
 }
